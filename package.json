@@ -1,0 +1,30 @@
+{
+  "name": "sha256-hash-generator",
+  "version": "1.0.0",
+  "description": "A free online SHA-256 hash generator that works entirely in your browser",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 3000",
+    "serve": "npx serve .",
+    "build": "echo 'No build process needed for static site'"
+  },
+  "keywords": [
+    "sha256",
+    "hash",
+    "cryptography",
+    "security",
+    "web-app",
+    "client-side",
+    "privacy"
+  ],
+  "author": "tandekaenock",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tandekaenock/sha256-app"
+  },
+  "homepage": "https://github.com/tandekaenock/sha256-app#readme",
+  "bugs": {
+    "url": "https://github.com/tandekaenock/sha256-app/issues"
+  }
+}
